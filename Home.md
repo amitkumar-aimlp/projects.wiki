@@ -1,3 +1,6 @@
 Welcome to the projects wiki!
 
-Change the home page ASAP
+**This wiki is all about:**
+1. AIML Projects
+2. Certifications
+3. Client Projects
