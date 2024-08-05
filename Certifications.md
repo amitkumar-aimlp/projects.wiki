@@ -1,7 +1,3 @@
-## Welcome to the Projects Wiki!
+## Certifications
 
-## This Wiki is all About:
-
-1. AIML Projects
-2. Certifications
-3. Client Projects
+Updating...

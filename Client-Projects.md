@@ -1,7 +1,3 @@
-## Welcome to the Projects Wiki!
+## Client Projects
 
-## This Wiki is all About:
-
-1. AIML Projects
-2. Certifications
-3. Client Projects
+We can discuss...
