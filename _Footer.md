@@ -1,1 +1,1 @@
-Custom Footer
+<a href="https://amitkumar-aimlp.github.io/projects/" target="_blank" rel="noopener noreferrer">Artificial Intelligence and Machine Learning (AIML) Projects</a> | <a href="https://github.com/amitkumar-aimlp/projects" target="_blank" rel="noopener noreferrer">View on GitHub</a> | <a href="https://github.com/amitkumar-aimlp" target="_blank" rel="noopener noreferrer">About Me</a> | <a href="https://amitkumar-aimlp.github.io/projects/contact-me" target="_blank" rel="noopener noreferrer">Contact Me</a>
